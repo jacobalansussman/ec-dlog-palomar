@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ECDlogPalomar.parameter_free_256bit_barrier",
+    "ECDlogPalomar.parameter_free_p384_barrier",
+    "ECDlogPalomar.lattice_determinant_rank_bound",
+    "ECDlogPalomar.indefinite_hyperbola_aliasing_barrier",
+    "ECDlogPalomar.abc_implies_szpiro_weierstrass",
+    "ECDlogPalomar.odd_theta_zero_locus",
+    "ECDlogPalomar.weierstrass_prime_lift_to_complex",
+    "ECDlogPalomar.unified_cm_normalized_recovery",
+    "ECDlogPalomar.genus2_six_odd_theta_pigeonhole",
+    "ECDlogPalomar.genus2_inert_prime_norm_sq",
+    "ECDlogPalomar.factoring_kummer_lcm_lb",
+    "ECDlogPalomar.factoring_hyperbola_and_degree_walls"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": true
+}

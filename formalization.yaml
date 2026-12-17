@@ -1,0 +1,155 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "ECDlogPalomar: Subexponential ECDLP/HCDLP Algorithms, Parameter-Free Security Barriers, Unified CM Collapse, ATG Defense, and Factoring Obstructions"
+  description: >-
+    A self-contained 69-module Lean 4 (v4.37.0) formalization of subexponential
+    elliptic- and hyperelliptic-curve discrete logarithm algorithms and structural
+    cryptographic security barriers, including: (1) core components of Eike Kiltz's
+    L[1/2, 2] ECDLP framework (hexagon:2612.03048v1), (2) constant-tightening and
+    Engine A collapse theorems (16-coordinate Level-2 WHT identities, Eisenstein A2
+    symmetry, zero-Siegel Noether cusp bound, Paley/Galois CRT optimality, sub-log
+    WHT doubling), (3) parameter-free 256-bit (c_lat = 0) and NIST P-384 security
+    barriers plus Game 2 structural lock-in barriers for c = 2, (4) unified class-number
+    h(D) >= 1 and all-nine-Heegner CM 2D single-sum collapse preserving L[1/2, 2],
+    (5) unconditional complex odd-theta zero-locus characterization via Liouville's
+    theorem, blind complex ECDLP recovery, and smooth integral/complex Weierstrass
+    lifting, (6) genus-2 Real Multiplication L[1/2, 2] hyperelliptic DLP (all-genera
+    theta factorization, 6-odd-theta Pigeonhole separation, Rosati 9-root cancellation),
+    (7) ECC defense theorems derived from OpenAI's Arithmetic Tensor Geometry as explicit
+    zero-axiom hypotheses, and (8) unconditional Kummer-Chebyshev LCM, Omega(N^{1/3})
+    hyperbola polytope, and degree-3/4 barriers against deterministic L[1/2] integer
+    factoring via degree-2 quadratic-exponent summation engines.
+  authors:
+    - "Jacob Sussman"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Jacob Sussman"
+
+classification:
+  arxiv: ["cs.CR", "math.NT"]
+  msc2020: ["11Y16", "11T71", "14G50", "11G05", "68V20"]
+
+sources:
+  - title: "Original theorems in ECDlogPalomar (parameter-free 256/384-bit barriers, unified h(D) >= 1 CM collapse, genus-2 RM HCDLP, unconditional odd-theta zero-locus & blind complex recovery, ATG ECC defense, and deterministic factoring barriers)"
+    type: "original-proof"
+    relationship: "other"
+  - title: "Elliptic Curve Discrete Logarithms in L[1/2, 2] Time"
+    authors:
+      - "Eike Kiltz"
+    id: "hexagon:2612.03048v1"
+    type: "paper"
+    location: "https://hexagonmath.org/pdf/2612.03048v1"
+    relationship: "background"
+    note: "Foundational L[1/2, 2] ECDLP framework whose core algebraic, analytic, and parameter bounds are analyzed, tightened, and extended."
+    author_endorsement: "not-contacted"
+  - title: "A deterministic subexponential algorithm for elliptic curve discrete logarithms"
+    authors:
+      - "Kaiyi Zhang"
+    id: "hexagon:2612.02490v1"
+    type: "paper"
+    location: "https://github.com/kzoacn/math"
+    relationship: "background"
+    note: "Foundational deterministic L[1/2, sqrt(12)] ECDLP framework and problem specification style."
+    author_endorsement: "not-contacted"
+  - title: "Arithmetic Tensor Geometry and Diophantine Problems (Families 382-383)"
+    authors:
+      - "OpenAI"
+    id: "https://github.com/openai/math"
+    type: "formalization"
+    location: "https://github.com/openai/math"
+    relationship: "background"
+    note: "External results (ClassicalABC, wire-perimeter lower bounds, period irrationality exponent 2) are passed strictly as explicit zero-axiom Lean hypotheses in ATGDefense."
+    author_endorsement: "not-contacted"
+
+related_formalizations:
+  - id: "https://github.com/jacobalansussman/ec-dlog-lhalf2-lean"
+    relationship: "supersedes"
+    note: "Earlier Lean v4.30.0-rc2 repository containing LHalf2, LHalf2CompactV1-V4, and ATGDefense; this repository upgrades to Lean v4.37.0 module system and adds CMCollapse, BridgeClosure, Genus2HCDLP, and FactoringBarriers."
+
+status:
+  scope: >-
+    All 69 modules in ECDlogPalomar/ and all 12 Comparator-checked headline theorems in
+    Challenge.lean / Solution.lean are completely proved over Mathlib v4.37.0 with zero
+    sorry and zero custom global axioms. External dependencies (such as the finite-field
+    4D abelian-scheme bridge FourfoldSumBridge in LHalf2/AbelianInterface.lean and OpenAI
+    ATG statements in ATGDefense/) are isolated as explicit Prop/structure hypotheses
+    rather than global axioms. The concrete single-tape TM0 compiler from kzoacn/math#7
+    (Sqrt12.InnerMachine, Lean v4.30.0-rc2) remains in the companion v4.30.0-rc2 repo.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini"]
+      framework: "Antigravity CLI"
+      tool_setup: "Human-directed multi-agent research, parallel Lean 4.37.0 module engineering, Colab remote compilation, and independent leanchecker/Comparator kernel verification"
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "Local Mac orchestration plus remote Linux/Colab 8-core 50 GB RAM build workers"
+      prompting_notes: "Human specified research directions, mathematical targets, verification standards, and review criteria; agents produced modular Lean 4 proofs checked against Mathlib v4.37.0."
+  spend_usd: "not tracked"
+  notes: "Developed by Jacob Sussman in collaboration with AI research and coding assistants under direct human direction and verified mechanically by Lean 4.37.0, leanchecker --verbose --fresh, and Palomar Comparator."
+
+fidelity:
+  divergences: >-
+    External assumptions from Kiltz's 4D abelian-scheme Engine A (LHalf2/AbelianInterface.lean)
+    and OpenAI's Arithmetic Tensor Geometry (ATGDefense/) are formulated as explicit Lean
+    hypotheses rather than axioms. All 12 advertised statements in Challenge.lean use only
+    standard Mathlib definitions and are proved unconditionally (with Theorem 5 taking
+    effective ABC explicitly as a hypothesis).
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "Jacob Sussman"
+  notes: >-
+    All 69 proof modules compile with -DwarningAsError=true, zero sorry, zero custom axioms,
+    standard axiom footprint [propext, Classical.choice, Quot.sound], and pass independent
+    leanchecker --verbose --fresh kernel replay as well as numerical Python 3 verification
+    scripts on real elliptic and genus-2 curves.
+
+alignment:
+  namespace: "ECDlogPalomar"
+  statements:
+    - source: "Parameter-free 256-bit and NIST P-384 security barriers & lattice determinant rank bound"
+      lean: "ECDlogPalomar.parameter_free_256bit_barrier"
+      module: "Challenge"
+      status: "proved"
+      note: "Exact statement in Challenge.lean proved via LHalf2CompactV2.ParameterFreeBarrier."
+    - source: "Indefinite hyperbola aliasing barrier"
+      lean: "ECDlogPalomar.indefinite_hyperbola_aliasing_barrier"
+      module: "Challenge"
+      status: "proved"
+      note: "Proved via LHalf2CompactV4.KappaIndefiniteBarriers."
+    - source: "Effective ABC to Szpiro Weierstrass bound"
+      lean: "ECDlogPalomar.abc_implies_szpiro_weierstrass"
+      module: "Challenge"
+      status: "proved"
+      note: "Effective ABC passed explicitly as a Prop hypothesis; zero global axioms."
+    - source: "Complex odd-theta zero-locus characterization & smooth Weierstrass lift"
+      lean: "ECDlogPalomar.odd_theta_zero_locus"
+      module: "Challenge"
+      status: "proved"
+      note: "Proved via Jacobi infinite product, removable singularity, and Liouville's theorem."
+    - source: "Unified class-number h(D) >= 1 and all-9 Heegner CM 2D collapse recovery"
+      lean: "ECDlogPalomar.unified_cm_normalized_recovery"
+      module: "Challenge"
+      status: "proved"
+      note: "Unifies all negative-discriminant quadratic orders and scale-c ideal-class normalizations."
+    - source: "Genus-2 six-odd-theta Pigeonhole separation and inert-prime norm-square divisibility"
+      lean: "ECDlogPalomar.genus2_six_odd_theta_pigeonhole"
+      module: "Challenge"
+      status: "proved"
+      note: "Proved via Genus2HCDLP.OddThetaPigeonhole and Genus2HCDLP.RMFourFactorCancel."
+    - source: "Kummer-Chebyshev LCM lower bound, Omega(N^{1/3}) hyperbola polytope wall, and degree-3/4 walls"
+      lean: "ECDlogPalomar.factoring_hyperbola_and_degree_walls"
+      module: "Challenge"
+      status: "proved"
+      note: "Proved unconditionally in ECDlogPalomar.FactoringBarriers."
+
+acknowledgements: "Built on Lean 4 (v4.37.0), Mathlib, and PalomarRegistry/PalomarTemplate."
