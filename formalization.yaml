@@ -67,7 +67,7 @@ related_formalizations:
 status:
   scope: >-
     All four Comparator-verified theorems in Challenge.lean / Solution.lean and all
-    33 compared definitions are proved completely unconditionally over Mathlib v4.37.0
+    supporting definitions are proved completely unconditionally over Mathlib v4.37.0
     with zero sorry and zero custom axioms. No finite-field discrete-logarithm runtime
     theorem, Turing-machine complexity bound, or cryptographic security reduction is
     claimed in the four compared Challenge declarations; the repository also contains
@@ -93,7 +93,7 @@ automation:
 fidelity:
   divergences: >-
     None for the four advertised original theorems: Challenge.lean states all four
-    theorems and all 33 supporting definitions directly over Mathlib v4.37.0, and
+    theorems and all supporting definitions directly over Mathlib v4.37.0, and
     Solution.lean proves them unconditionally without extra hypotheses or axioms.
 
 review:

@@ -7,41 +7,10 @@
     "ECDlogPalomar.complex_blind_probe_recovers_x",
     "ECDlogPalomar.integer_hyperbola_polytope_facet_lb"
   ],
-  "definition_names": [
-    "ECDlogPalomar.xorEta",
-    "ECDlogPalomar.allOnes",
-    "ECDlogPalomar.hammingWt",
-    "ECDlogPalomar.whtSign",
-    "ECDlogPalomar.whtPair",
-    "ECDlogPalomar.intParity",
-    "ECDlogPalomar.oddVec",
-    "ECDlogPalomar.quadForm",
-    "ECDlogPalomar.linForm",
-    "ECDlogPalomar.oddExp",
-    "ECDlogPalomar.oddTheta",
-    "ECDlogPalomar.e₁",
-    "ECDlogPalomar.e₂",
-    "ECDlogPalomar.d₁",
-    "ECDlogPalomar.d₂",
-    "ECDlogPalomar.uVec",
-    "ECDlogPalomar.vVec",
-    "ECDlogPalomar.planeV",
-    "ECDlogPalomar.charBit",
-    "ECDlogPalomar.charParity",
-    "ECDlogPalomar.PosDefIm",
-    "ECDlogPalomar.riemannThetaTerm",
-    "ECDlogPalomar.riemannTheta",
-    "ECDlogPalomar.riemannTheta4",
-    "ECDlogPalomar.signM",
-    "ECDlogPalomar.oddTheta1",
-    "ECDlogPalomar.oddTheta4",
-    "ECDlogPalomar.evenLift",
-    "ECDlogPalomar.uBlind",
-    "ECDlogPalomar.vBlind",
-    "ECDlogPalomar.complexBlindProbe",
-    "ECDlogPalomar.isBlindHyperplane",
-    "ECDlogPalomar.blindMvPolyMod"
-  ],
-  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
-  "enable_nanoda": true
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
 }

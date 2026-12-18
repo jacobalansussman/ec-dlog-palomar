@@ -25,7 +25,7 @@ Every module in `ECDlogPalomar/` and `Solution.lean` compiles with `-DwarningAsE
 
 ## Advertised Comparator Surface (`Challenge.lean` & `Solution.lean`)
 
-`Challenge.lean` states 4 self-contained, unconditional headline theorems (with 33 supporting definitions listed in `comparator.json`) purely over Mathlib `v4.37.0`, verified against `Solution.lean` by Palomar Comparator (`con-ron` / `NanoDa`):
+`Challenge.lean` states 4 self-contained, unconditional headline theorems (with all supporting definitions defined concretely in `Challenge.lean`, `definition_names: []` in `comparator.json`) purely over Mathlib `v4.37.0`, verified against `Solution.lean` by Palomar Comparator (`con-ron` / `NanoDa`):
 
 1. `ECDlogPalomar.riemann_level2_wht_identities` — exact 16-coordinate Level-2 WHT differential-addition (ID-1) and 3-way triple-sum (ID-2) bilinear theta identities plus even-weight nullwerte symmetry over arbitrary complex $4 \times 4$ matrices.
 2. `ECDlogPalomar.genusG_plane_sum_theta4_factor` — exact $4g$-dimensional Riemann theta plane-sum factorization across all genera $g \ge 1$ and all $2^{2g}$ half-integer characteristics $(\alpha, \beta)$ with universal sign $(\mathrm{signM}\,M)^{\alpha \cdot \beta}$.
