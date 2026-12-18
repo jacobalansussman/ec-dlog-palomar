@@ -6,6 +6,7 @@ public import Mathlib.Analysis.Normed.Group.InfiniteSum
 public import Mathlib.Topology.Algebra.InfiniteSum.Ring
 public import Mathlib.Algebra.Polynomial.Basic
 public import Mathlib.Algebra.MvPolynomial.Basic
+public import Mathlib.Algebra.MvPolynomial.CommRing
 public import Mathlib.LinearAlgebra.Span.Basic
 public import Mathlib.Data.Matrix.Basic
 public import Mathlib.Data.ZMod.Basic
