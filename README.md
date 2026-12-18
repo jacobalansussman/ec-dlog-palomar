@@ -25,7 +25,12 @@ Every module in `ECDlogPalomar/` and `Solution.lean` compiles with `-DwarningAsE
 
 ## Advertised Comparator Surface (`Challenge.lean` & `Solution.lean`)
 
-`Challenge.lean` states 12 flagship theorems purely in standard Mathlib types (`definition_names: []` in `comparator.json`), verified against `Solution.lean` by Palomar Comparator (`con-ron` / `NanoDa`) and Lean `v4.37.0`.
+`Challenge.lean` states 4 self-contained, unconditional headline theorems (with 33 supporting definitions listed in `comparator.json`) purely over Mathlib `v4.37.0`, verified against `Solution.lean` by Palomar Comparator (`con-ron` / `NanoDa`):
+
+1. `ECDlogPalomar.riemann_level2_wht_identities` — exact 16-coordinate Level-2 WHT differential-addition (ID-1) and 3-way triple-sum (ID-2) bilinear theta identities plus even-weight nullwerte symmetry over arbitrary complex $4 \times 4$ matrices.
+2. `ECDlogPalomar.genusG_plane_sum_theta4_factor` — exact $4g$-dimensional Riemann theta plane-sum factorization across all genera $g \ge 1$ and all $2^{2g}$ half-integer characteristics $(\alpha, \beta)$ with universal sign $(\mathrm{signM}\,M)^{\alpha \cdot \beta}$.
+3. `ECDlogPalomar.complex_blind_probe_recovers_x` — unconditional zero-bridge blind recovery of $x \in \mathbb{Z}/\ell\mathbb{Z}$ from `complexBlindProbe` across primes $\prod r > 2(1 + 4\ell)^4$.
+4. `ECDlogPalomar.integer_hyperbola_polytope_facet_lb` — unconditional $\Omega(N^{1/3})$ integer hyperbola polytope facet lower bound ($M + 1 \le 10 K$ for $10 \le M$, $M^3 \le N$).
 
 ## Companion Repository & Papers
 - Earlier Lean `v4.30.0-rc2` repository (including the concrete single-tape `TM0` `ExactSumTM` machine linked to `kzoacn/math#7`, Papers 1 & 2 PDFs, and the 10-script Python prototype suite): [`jacobalansussman/ec-dlog-lhalf2-lean`](https://github.com/jacobalansussman/ec-dlog-lhalf2-lean).
