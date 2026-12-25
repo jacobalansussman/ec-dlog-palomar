@@ -1,10 +1,10 @@
 # `ECDlogPalomar` — Lean 4 (`v4.37.0`, `module` System) Formalization of Subexponential ECDLP/HCDLP, Parameter-Free Security Barriers, Unified CM Collapse, ATG Defense, & Factoring Obstructions
 
-A **100% self-contained, Mathlib-only, 69-module Lean 4 (`v4.37.0`, `module` system)** repository formatted for mechanical verification and registration on [Palomar](https://palomar-registry.org/) via [`https://submit.palomar-registry.org/`](https://submit.palomar-registry.org/).
+A **100% self-contained, Mathlib-only, 70-module Lean 4 (`v4.37.0`, `module` system)** repository formatted for mechanical verification and registration on [Palomar](https://palomar-registry.org/) via [`https://submit.palomar-registry.org/`](https://submit.palomar-registry.org/).
 
 Every module in `ECDlogPalomar/` and `Solution.lean` compiles with `-DwarningAsError=true`, **zero `sorry`**, **zero custom global `axiom`**, **zero `unsafe`**, **zero `implemented_by`**, and **zero `native_decide`**, depends strictly on `[propext, Classical.choice, Quot.sound]`, and passes independent kernel replay via `leanchecker --verbose --fresh` and `lake comparator`.
 
-## What Is Formalized (69 Modules + `Challenge.lean` / `Solution.lean`)
+## What Is Formalized (70 Modules + `Challenge.lean` / `Solution.lean`)
 
 1. **`ECDlogPalomar/CMCollapse/` (5 modules, NEW):** Unified 2-parameter imaginary quadratic order `QuadOrder (t n : ℤ)` covering **all 9 Heegner class-number-1 discriminants** ($D \in \{-3, -4, -7, -8, -11, -19, -43, -67, -163\}$) and **higher class-number $h(D) \ge 1$ CM curves**, proving exact unit-group classification, scale-$c$ ideal-class normalization ($\tilde{A}^2 + 4 N(\tilde{B}) = \ell^2$), automatic denominator non-degeneracy, zero-ambiguity discrete-log recovery $x = -\tilde{A}/(2\varphi_\lambda(\overline{\tilde{B}}))$, and the exact $|D| = L_\ell[1/2, o(1)]$ crossover preserving `ECSolve.Specification.rate ... 2` with zero 4D abelian schemes. Verified live on 9 real $\mathbb{F}_p$ curves (including $h = 2$ non-principal $D = -15, -20$) in `prototype/cm_unify_test.py`.
 2. **`ECDlogPalomar/BridgeClosure/` (7 modules, NEW):**
@@ -22,6 +22,7 @@ Every module in `ECDlogPalomar/` and `Solution.lean` compiles with `-DwarningAsE
    - Elementary $\Omega(N^{1/3})$ integer hyperbola polytope facet lower bound $M + 1 \le 10 K$ (`HyperbolaWall.lean`),
    - Multivariate total-degree walls (`deg(t i k) = 3`, `deg((i k - N)^2) = 4`) and indefiniteness (`DegreeWalls.lean`).
 5. **Full Lean `v4.37.0` Port of `LHalf2/`, `CompactV1/`–`V4/`, and `ATGDefense/` (47 modules):** Standalone Mathlib-only `ECSolve/Specification.lean`, `ECIdentity/Rate.lean`, core Kiltz `LHalf2/` theorems, Compact Theorems A–Q (16-coord Level-2 WHT, Eisenstein $A_2$, parameter-free 256-bit & NIST P-384 barriers, Noether cusp bound, Paley/Galois CRT optimality, Game 2 Weyl & indefinite barriers), and OpenAI ATG ECC defense Theorems R–T (`ClassicalABC` $\implies$ Szpiro & Xedni, wire-perimeter bounds, period irrationality resilience).
+6. **`ECDlogPalomar/TorusSemaev/` (1 module, NEW):** An explicit counterexample to direct coordinatewise cyclotomic-torus symmetry in a Chebyshev–Semaev relation system. Over $\mathbb F_{1291}$, with $N=17=\Phi_4(4)$ and $E:y^2=x^3+x+1$, the triple $(50,233,1161)$ satisfies all $C_{17}$ membership equations and the degree-four Semaev resultant at $x_R=4$, while its $C_4$ image $(227,520,133)$ has resultant $375\ne0$. Exact secant certificates also verify the underlying actual curve-point decomposition. The zero-dependency regression `prototype/torus_semaev_test.py` reproduces this witness and tests order-3, order-4, and order-7 cyclotomic analogues against a generic control. This falsifies only direct coordinatewise closure, not specially compatible or redesigned equivariant constructions.
 
 ## Advertised Comparator Surface (`Challenge.lean` & `Solution.lean`)
 
