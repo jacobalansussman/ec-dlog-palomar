@@ -5,6 +5,7 @@ public import ECDlogPalomar.Genus2HCDLP.GenusGTheta_P1
 public import ECDlogPalomar.Genus2HCDLP.GenusGTheta_P2
 public import ECDlogPalomar.Genus2HCDLP.OddThetaPigeonhole
 public import ECDlogPalomar.Genus2HCDLP.RMFourFactorCancel
+public import ECDlogPalomar.Genus2HCDLP.MixedPlaneObstruction
 
 @[expose] public section
 
