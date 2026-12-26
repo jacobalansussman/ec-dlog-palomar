@@ -14,7 +14,8 @@ This script preserves three controls:
   * a common plane with non-diagonal Omega: the identity holds.
 
 The test is zero-dependency and uses truncated theta series only as numerical
-controls.  The matrix forcing statement is proved independently in
+controls.  The off-diagonal bilinear-form argument and matrix forcing statement
+are proved independently in
 ECDlogPalomar/Genus2HCDLP/MixedPlaneObstruction.lean.
 """
 
