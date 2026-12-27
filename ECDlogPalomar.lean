@@ -23,3 +23,4 @@ public import ECDlogPalomar.CMCollapse.Main
 public import ECDlogPalomar.BridgeClosure.Main
 public import ECDlogPalomar.Genus2HCDLP.Main
 public import ECDlogPalomar.FactoringBarriers.Main
+public import ECDlogPalomar.TorusSemaev.Main
