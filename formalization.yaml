@@ -101,7 +101,7 @@ review:
   reviewers:
     - "Jacob Sussman"
   notes: >-
-    All four compared theorems and all 69 repository modules compile cleanly with
+    All four compared theorems and all 71 repository modules compile cleanly with
     -DwarningAsError=true, zero sorry, standard axioms [propext, Classical.choice,
     Quot.sound] only, and independent kernel verification (leanchecker, con-ron,
     and NanoDa).
